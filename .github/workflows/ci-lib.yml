@@ -23,7 +23,7 @@ jobs:
       PACK_DIR: /root/.pack
     strategy:
       fail-fast: false
-    container: ghcr.io/stefan-hoeck/idris2-pack:latest
+    container: ghcr.io/idris-community/idris2-pack:latest
     steps:
       - name: Checkout
         uses: actions/checkout@v2
